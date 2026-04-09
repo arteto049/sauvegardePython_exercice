@@ -1,0 +1,4 @@
+Compte rendu :
+- test de sauvegarde
+- vérification du hash
+- restauration correcte

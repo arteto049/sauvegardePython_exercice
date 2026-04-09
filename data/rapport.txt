@@ -1,0 +1,7 @@
+Rapport synthétique
+
+Le pipeline de sauvegarde permet :
+- d'archiver les fichiers
+- de calculer une empreinte
+- de chiffrer l'archive
+- de restaurer les données
